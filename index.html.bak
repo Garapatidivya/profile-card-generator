@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <!-- Page Title -->
+  <title>Profile Card Generator</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome (For Social Media Icons) -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- html2canvas Library (For Download Feature) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- ========================= -->
+  <!-- DARK MODE TOGGLE BUTTON -->
+  <!-- ========================= -->
+  <button id="themeToggle">🌙</button>
+
+
+  <!-- ========================= -->
+  <!-- FORM SECTION -->
+  <!-- ========================= -->
+  <div class="form-section">
+
+    <h2>Create Profile</h2>
+
+    <!-- Name Input -->
+    <input type="text" id="name" placeholder="Enter Name">
+
+    <!-- Role Input -->
+    <input type="text" id="role" placeholder="Enter Role">
+
+    <!-- Image Upload -->
+    <input type="file" id="image" accept="image/*">
+
+    <!-- Bio Input -->
+    <textarea id="bio" placeholder="Enter Bio"></textarea>
+
+    <!-- LinkedIn URL -->
+    <input type="text" id="linkedin" placeholder="Enter LinkedIn profile link(linkedin.com/yourname)">
+
+    <!-- GitHub URL -->
+    <input type="text" id="github" placeholder="Enter GitHub profile link(github.com/yourname)">
+
+    <!-- Instagram URL -->
+    <input type="text" id="instagram" placeholder="Enter Instagram profile link(instagram.com/yourname)">
+
+    <!-- Facebook URL -->
+    <input type="text" id="facebook" placeholder="Enter Facebook profile link (facebook.com/yourname)">
+
+
+    <!-- ========================= -->
+    <!-- ACTION BUTTONS -->
+    <!-- ========================= -->
+    <div class="action-buttons">
+
+      <button id="downloadBtn">📥 Download</button>
+      <button id="copyBtn">📋 Copy Link</button>
+      <button id="whatsappBtn">🟢 WhatsApp</button>
+
+    </div>
+
+  </div>
+
+
+  <!-- ========================= -->
+  <!-- PREVIEW SECTION -->
+  <!-- ========================= -->
+  <div class="preview-section">
+
+    <div class="card" id="profileCard">
+
+      <!-- Default Avatar Image -->
+      <img id="previewImage"
+           src="https://i.pravatar.cc/150?img=3"
+           crossorigin="anonymous">
+
+      <!-- Preview Name -->
+      <h3 id="previewName">Your Name</h3>
+
+      <!-- Preview Role -->
+      <p id="previewRole">Your Role</p>
+
+      <!-- Preview Bio -->
+      <p id="previewBio">Your bio will appear here...</p>
+
+      <!-- ========================= -->
+      <!-- SOCIAL MEDIA ICON LINKS -->
+      <!-- IMPORTANT:
+           IDs must match script.js exactly
+      -->
+      <!-- ========================= -->
+      <div class="links">
+
+        <!-- LinkedIn Icon -->
+        <a id="previewLinkedin"
+           href="#"
+           target="_blank"
+           style="display:none;">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+
+        <!-- GitHub Icon -->
+        <a id="previewGithub"
+           href="#"
+           target="_blank"
+           style="display:none;">
+          <i class="fa-brands fa-github"></i>
+        </a>
+
+        <!-- Instagram Icon -->
+        <a id="previewInstagram"
+           target="_blank"
+           style="display:none;">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <!-- Facebook Icon -->
+        <a id="previewFacebook"
+           target="_blank"
+           style="display:none;">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<!-- External JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>

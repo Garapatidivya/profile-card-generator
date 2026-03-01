@@ -1,0 +1,243 @@
+/* ===================================== */
+/*               BODY STYLE              */
+/* ===================================== */
+
+/* 
+  Applies default font, background color,
+  and spacing to the entire page
+*/
+body {
+  font-family: Arial, sans-serif;  /* Main font */
+  background: #f4f6f9;             /* Light gray background */
+  margin: 0;                       /* Remove default browser margin */
+  padding: 20px;                   /* Add spacing inside page */
+}
+
+
+/* ===================================== */
+/*            MAIN CONTAINER             */
+/* ===================================== */
+
+/* 
+  Displays form section and preview card
+  side-by-side using flexbox
+*/
+.container {
+  display: flex;    /* Horizontal layout */
+  gap: 40px;        /* Space between sections */
+}
+
+
+/* ===================================== */
+/*             FORM SECTION              */
+/* ===================================== */
+
+/* 
+  Styles the left-side form container
+*/
+.form-section {
+  width: 300px;              /* Fixed width */
+  display: flex;
+  flex-direction: column;    /* Stack items vertically */
+  gap: 10px;                 /* Space between inputs */
+}
+input, textarea {
+    width: 100%;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+  }
+/* 
+  Makes bio text smaller inside preview card
+*/
+#previewBio {
+  font-size: 12px;   /* Adjust if needed */
+}
+#previewGithub {
+  color: #171515;   /* Official GitHub black */
+}
+/* Instagram gradient effect */
+#previewInstagram {
+  background: radial-gradient(circle at 30% 107%, 
+    #fdf497 0%, 
+    #fdf497 5%, 
+    #fd5949 45%, 
+    #d6249f 60%, 
+    #285AEB 90%);
+    
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+/* Facebook blue */
+#previewFacebook {
+  color: #1877F2;   /* Official Facebook color */
+}
+#previewLinkedin {
+  color: #0077B5;   /* Official LinkedIn color */
+}
+
+/* 
+  Styles all input fields and textarea
+*/
+.form-section input,
+.form-section textarea {
+  padding: 8px;       /* Inner spacing */
+  font-size: 14px;    /* Text size */
+}
+
+
+/* ===================================== */
+/*             BUTTON GROUP              */
+/* ===================================== */
+
+/* 
+  Container that holds action buttons
+*/
+.action-buttons {
+  display: flex;       /* Align buttons in a row */
+  gap: 10px;           /* Space between buttons */
+  flex-wrap: wrap;     /* Move buttons to next line if needed */
+}
+
+/* 
+  Styling for action buttons
+*/
+.action-buttons button {
+  padding: 8px 10px;    /* Button size */
+  border: none;         /* Remove border */
+  background: #0077ff;  /* Blue background */
+  color: white;         /* White text */
+  cursor: pointer;      /* Pointer on hover */
+  border-radius: 4px;   /* Rounded corners */
+}
+
+
+/* ===================================== */
+/*            PROFILE CARD               */
+/* ===================================== */
+
+/* 
+  Styles the preview profile card
+*/
+.card {
+  width: 300px;
+  height: 350px;
+  padding: 25px;
+  background: white;
+  border-radius: 20px;  /* Rounded card edges */
+  text-align: center;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.1); /* Soft shadow */
+}
+.card h3,
+.card p {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+/* 
+  Styles profile image inside card
+*/
+.card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;  /* Makes image circular */
+  object-fit: cover;   /* Prevent image distortion */
+  margin-bottom: 10px;
+}
+
+
+/* ===================================== */
+/*            SOCIAL LINKS               */
+/* ===================================== */
+
+/* 
+  Styles social media icons/links
+*/
+.links a {
+  display: inline-block;
+  margin: 5px;
+  text-decoration: none;  /* Remove underline */
+  color: #0077ff;         /* Default blue color */
+  font-size: 22px;        /* Icon size */
+  transition: 0.3s;
+}
+
+/* Hover effect for icons */
+.links a:hover {
+  transform: scale(1.2);  /* Slight zoom effect */
+}
+
+
+/* ===================================== */
+/*              DARK MODE                */
+/* ===================================== */
+
+/* 
+  Applies dark theme when "dark-mode"
+  class is added to body
+*/
+.dark-mode {
+  background: #121212;  /* Dark background */
+  color: white;         /* Light text */
+}
+.dark-mode #previewGithub {
+  color: white;
+}
+
+/* Dark mode input styling */
+.dark-mode .form-section input,
+.dark-mode .form-section textarea {
+  background: #1e1e1e;
+  color: white;
+  border: 1px solid #333;
+}
+
+/* Dark mode card styling */
+.dark-mode .card {
+  background: #1e1e1e;
+  color: white;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.6);
+}
+
+/* Dark mode button color */
+.dark-mode .action-buttons button {
+  background: #00adb5;
+}
+
+/* Dark mode icon color */
+.dark-mode .links a {
+  color: #00adb5;
+}
+
+
+/* ===================================== */
+/*          DARK MODE TOGGLE             */
+/* ===================================== */
+
+/* 
+  Styles the dark mode toggle button
+*/
+#themeToggle {
+ /* position: fixed; Uncomment if you want the button fixed on screen */ 
+ width:20px; 
+ height:600px; 
+ top: 20px; 
+ right: 20px; 
+ padding: 4px 1px; 
+ border: none; 
+ border-radius: 20px; 
+ background: #222; 
+ color: white; 
+ cursor: pointer; 
+ transition: 0.3s; 
+ z-index: 1000; }
+/* Hover effect */
+#themeToggle:hover {
+  transform: scale(1.1);
+}
+
+/* Toggle button color in dark mode */
+.dark-mode #themeToggle {
+  background: #00adb5;
+}
